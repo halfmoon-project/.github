@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.webp" alt="Halfmoon Project" width="100%" />
+<img src="https://raw.githubusercontent.com/halfmoon-project/.github/main/profile/banner.webp" alt="Halfmoon Project" width="100%" />
 
 # Halfmoon Project
 
